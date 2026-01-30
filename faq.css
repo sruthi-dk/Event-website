@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+body {
+  background: linear-gradient(180deg, #141414, #d2c4a6);
+  color: white;
+}
+
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+#logdiv {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    font-family: Geneva;
+}
+
+nav {
+    margin-left: 500px;
+}
+
+nav a {
+    text-decoration: none;
+    color: aliceblue;
+    padding: 15px;
+}
+
+a:active {
+    color: aliceblue;
+}
+
+#hed {
+    font-family: 'Trebuchet MS';
+}
+
+#set a {
+    text-decoration: none;
+    color: #484444;
+}
+
+body {
+    border: 10px;
+    background-color: rgb(3, 3, 3);
+    color: aliceblue;
+    padding-top: 20px;
+}
+
+.faq-section {
+  margin-top: 40px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+}
+
+.faq-title {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+
+.faq-box {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 18px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.faq-box h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.faq-box p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+.wen{
+    position: absolute;
+}
+.went{
+    width: 100%;
+    height: auto;
+    background-image: url(image/dec4.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+.wents{
+    text-align: center;
+    color: white;
+    padding: 90px;
+    border-radius: 10px;
+}
+.went a{
+    color: white;
+    text-decoration: none;
+}
